@@ -157,6 +157,6 @@ Issue templates are provided to make reporting bugs and requesting features as q
 
 ## Support the Project
 
-If you find this plugin useful, please leave a star on GitHub or consider supporting its development!
+If you find this plugin useful, please leave a star ⭐ on GitHub or consider supporting its development!
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/T5T725W4FX)
